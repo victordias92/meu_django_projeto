@@ -5,24 +5,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="stylesheet" href="{% static 'minha_pagina\css\style.css'%}">
+    <link rel="stylesheet" href="{% static 'minha_pagina\css\style.css' %}">
 </head>
 <body>
-    <div class="form_auth">
-        <form method="POST">
-        {% csrf_token %}
-        <label for="user">usuario</label>
-        <input id="user" type="text" placeholder="username" name="username" required>
-        <label for="password">password</label>
-        <input id="password" type="password" placeholder="senha" name="password" required>
-        <button type="submit">Enviar</button>
+    <div class="parent">
+        
+        <div class="container-master">
+       
+            <div class="form_auth">
+                <form method="POST">
+                    {% csrf_token %}
+                    <label for="user">User name</label>
+                    <input class='inpu' id="user" type="text" placeholder="username" name="username" required>
+                    <label for="password">password</label>
+                    <input id="password" type="password" placeholder="senha" name="password" required>
+                    <button type="submit">Enviar</button>
 
 
 
-    </form>
+                </form>
 
-    </div>
+            </div>
     
+
+        </div>
+        
+    </div>
+  
+  
    
 
 </body>

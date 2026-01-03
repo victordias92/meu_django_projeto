@@ -20,12 +20,13 @@ def login_view(request):
         messages.error(request, "senha e usuariuo invalido")
         return render(request, 'login.html')
         
-    return render(request, 'login.html')
+    return render(request, 'home.html')
     
 
 
-@login_required   
+
 def home_view(request): 
+    
     return render(request, 'home.html',)
 
 

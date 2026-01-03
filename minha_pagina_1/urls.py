@@ -23,6 +23,8 @@ from django.views.generic import RedirectView
 urlpatterns = [
    
     path('admin/', admin.site.urls),
-    path('', include('minha_pagina.urls'))
+    path('', include('minha_pagina.urls')),
+    path("__reload__/", include("django_browser_reload.urls"))
+
    
 ]

@@ -1,55 +1,40 @@
-*{
-    margin: 10px;
-    display: flex;
-    padding: 0;
-    justify-content: center;
-   
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+ margin: 10px 20px 10px 20px;
+  background: #222;
+  color: #fff;
+  padding: 20px 0;
+  border-radius: 40px;
+  height: 10vh;
+ 
+}
+nav ul {
+  
+  list-style: none;
+  display: flex; 
+  flex-direction: row;             /* coloca os itens lado a lado */
+  justify-content: space-around;
+  align-items: center;
+  gap: 15px;
+  padding: 0;
+}
+
+nav ul li:hover{
+    outline: none;
+    background-color: #FD853A;
+
 }
 
 
-.form_auth{
-    display: flex;
-    
-    height: 400px;
-    width: 400px;
-    justify-content: center;
-    align-items: center;
-    
-    box-shadow: 2px 8px 8px 0 rgba(2, 45, 132, 0.5);
-
-    background-color: rgba(38, 34, 48, 0.5);
-    padding: auto;
-    border-radius: 3px;
-}
-form{
-    flex-direction: column;
-    align-items: center;
-
-}
-button{
-    width: 60px;
-}
-#user{
-    border-radius: 4px;
-
-    
-
-}
-#user:focus{
-    box-shadow: 0 8px 0 2px rgb(255, 179, 79);
-}
-
-
-h1{
-    font-size: 40px;
-    color: darkviolet;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-
-.central_container{
-    background-color: blue;
-    padding: 0;
-    margin: 0;
-    width: 500vh;
-}
